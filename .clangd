@@ -1,0 +1,7 @@
+CompileFlags:
+  CompilationDatabase: build
+  Add:
+    - --target=arm-none-eabi
+
+QueryDriver:
+  - /home/tigran/.pico-sdk/toolchain/15_2_Rel1/bin/arm-none-eabi-*
